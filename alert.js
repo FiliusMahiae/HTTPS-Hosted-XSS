@@ -1,1 +1,1 @@
-alert(1)
+alert ("Pwned! Also i have ur cookies:" + document.cookie);
